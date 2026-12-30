@@ -1,0 +1,16 @@
+group_type,group_label,gross_income_midpoint_usd,pct_holding,median_transaction_accounts_usd,source_sheet,source_row
+income_percentile,Less than 20,20100,95.5,900,Table 6 22 %s & medians,84
+income_percentile,20-39.9,43100,97.9,2600,Table 6 22 %s & medians,85
+income_percentile,40-59.9,70300,99.8,7100,Table 6 22 %s & medians,86
+income_percentile,60-79.9,115000,99.9,15700,Table 6 22 %s & medians,87
+income_percentile,80-89.9,189200,100.0,33700,Table 6 22 %s & medians,88
+income_percentile,90-100,390100,100.0,111100,Table 6 22 %s & medians,89
+age_group,Less than 35,,98.2,5400,Table 6 22 %s & medians,93
+age_group,35-44,,98.4,7500,Table 6 22 %s & medians,94
+age_group,45-54,,98.9,8800,Table 6 22 %s & medians,95
+age_group,55-64,,98.3,7900,Table 6 22 %s & medians,96
+age_group,65-74,,98.8,13500,Table 6 22 %s & medians,97
+age_group,75 or more,,99.8,10000,Table 6 22 %s & medians,98
+housing_status,Owner,,99.2,15000,Table 6 22 %s & medians,138
+housing_status,Renter or other,,97.7,2000,Table 6 22 %s & medians,139
+all_families,All families,70300,98.6,8000,Table 6 22 %s & medians,80

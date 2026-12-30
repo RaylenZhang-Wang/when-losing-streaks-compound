@@ -1,0 +1,6 @@
+quintile,mean_income_before_taxes_usd,est_after_tax_income_usd,total_expenditures_usd,food_at_home_usd,housing_usd,transportation_usd,healthcare_usd,essential_expenditures_usd,source_sheet
+Lowest 20 percent,15596,16171,33776,3707,13943,4917,3539,26106,Table 1101
+Second 20 percent,40751,40621,48923,4680,18656,7809,4844,35989,Table 1101
+Third 20 percent,71057,66606,65487,5756,22674,11909,5753,46092,Table 1101
+Fourth 20 percent,116717,104559,87922,6917,27951,15914,7010,57792,Table 1101
+Highest 20 percent,264518,211042,150093,9198,43897,25279,9633,88007,Table 1101

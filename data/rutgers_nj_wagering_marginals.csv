@@ -1,0 +1,9 @@
+dimension,category,bettor_or_bet_count,mean_bets_per_year,mean_wager_usd,source_note
+age,21-24,48731,192.71,40.55,Rutgers NJ Sports Wagering Report
+age,25-34,118771,148.26,58.55,Rutgers NJ Sports Wagering Report
+age,35-44,64998,128.53,66.78,Rutgers NJ Sports Wagering Report
+age,45-54,35129,144.59,60.58,Rutgers NJ Sports Wagering Report
+age,55-64,17776,167.70,50.52,Rutgers NJ Sports Wagering Report
+age,65+,5513,195.18,37.08,Rutgers NJ Sports Wagering Report
+gender,Male,23214107,175.00,52.86,Rutgers NJ Sports Wagering Report
+gender,Female,3165689,74.00,44.81,Rutgers NJ Sports Wagering Report
